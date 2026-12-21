@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ----- Terraform -----
+# Local plugin and module cache created by terraform init
+.terraform/
+# State files can contain secrets, so they must never be committed
+*.tfstate
+*.tfstate.*
+# Saved plan files may also contain sensitive values
+*.tfplan
+# Variable files often hold account IDs or secrets
+*.tfvars
+*.tfvars.json
+# Keep example variable files so others know which values are needed
+!*.tfvars.example
+# Crash logs from Terraform
+crash.log*
+
+# ----- Application secrets -----
+# Local API key files and any secrets folder
+*.apikey
+secrets/
+
+# ----- Windows system files -----
+Thumbs.db
+desktop.ini
